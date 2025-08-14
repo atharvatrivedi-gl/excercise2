@@ -1,0 +1,3 @@
+/home/batman/projects/excercise2/build/CMakeFiles/MyApp.dir
+/home/batman/projects/excercise2/build/CMakeFiles/edit_cache.dir
+/home/batman/projects/excercise2/build/CMakeFiles/rebuild_cache.dir
